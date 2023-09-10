@@ -15,6 +15,6 @@ Specific Data Gathering would include different modules like:
 Other Features and Considerations:
 * Add automation capabilities to periodically collect and update information, making the toolkit more efficient for continuous OSINT operations.
 * Create a feature for generating detailed reports that users can export. These reports should include the findings and analysis from OSINT operations.
-* Ensure that your toolkit respects privacy and ethical considerations. Don't collect or use data in ways that may infringe on privacy rights or break the law.
+* Ensure that the toolkit respects privacy and ethical considerations. Don't collect or use data in ways that may infringe on privacy rights or break the law.
 * Provide thorough documentation explaining how to use your toolkit, including examples and best practices for OSINT investigations.
 * Continue to update and maintain your toolkit to adapt to changes in data sources and to patch any security vulnerabilities.
