@@ -5,7 +5,7 @@ The idea of this project is to build a skatebaord that can scan for wifi network
 
 The advantage of _warskating_ as opposed to wardriving is that since a skateboard moves slower than a car, it will give the system more time to scan for networks.
 
-After the data is collected and uploaded to the map, each network can be analyzed for security strength, leading to a greater understanding of Burlington's security practices. The final report will aim to inform small businesses with weak network security on how they can better fortify it.
+After the data is collected and uploaded to the map, each network can be analyzed for security strength, leading to a greater understanding of Burlington's security practices. The final report will aim make a map of free and secure Wi-Fi nodes around Burlington that can be used by tourists and people who need internet access.
 
 [Warskating Mind Map](https://atlas.mindmup.com/2023/09/0ef4632051e211eea15001386b46fb52/warskating_wardriving_skateboard_/index.html)
 
