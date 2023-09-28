@@ -7,6 +7,10 @@ The advantage of _warskating_ as opposed to wardriving is that since a skateboar
 
 After the data is collected and uploaded to the map, each network can be analyzed for security strength, leading to a greater understanding of Burlington's security practices. The final report will aim make a map of free and secure Wi-Fi nodes around Burlington that can be used by tourists and people who need internet access.
 
+Deliverables:
+* Wi-Fi map of Burlington area
+* Wardriving skateboard
+
 [Warskating Mind Map](https://atlas.mindmup.com/2023/09/0ef4632051e211eea15001386b46fb52/warskating_wardriving_skateboard_/index.html)
 
 ![image](https://github.com/LilPest0/CCC410F22/assets/90120192/86826161-4a13-4f0f-b600-15d2d194144f)
