@@ -10,6 +10,7 @@ After the data is collected and uploaded to the map, each network can be analyze
 Deliverables:
 * Wi-Fi map of Burlington area
 * Wardriving skateboard
+* How-to Article
 
 [Warskating Mind Map](https://atlas.mindmup.com/2023/09/0ef4632051e211eea15001386b46fb52/warskating_wardriving_skateboard_/index.html)
 
