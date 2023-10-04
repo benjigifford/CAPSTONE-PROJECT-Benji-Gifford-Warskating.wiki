@@ -10,3 +10,8 @@
 | | Inspiration for what I could do with the map after the data is collected.|
 | [5](references#5) | Liu , X., Wen , J., Tang , S., Cao , J., &amp; Shen, J. (2017). City-Hunter: Hunting Smartphones in Urban Areas. IEEE Digital Library. https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/icdcs/2017/1792a162/12OmNqEji0M |
 | | Wardriving can be used for finding smartphones |
+| [6](references#6) | Lynd, Alex (2019). Wardriving Skateboard WiFi Recon w/ the Raspberry Pi. YouTube. https://www.youtube.com/watch?v=ltFtWWeShe8 |
+| | Precedent of warskating |
+| [7](references#7) | Cook, Jeremy (2019). AuditPi Portable Pi Setup and “WarSkating” Device. hackster.io. https://www.hackster.io/news/auditpi-portable-pi-setup-and-warskating-device-a152c2a0962f |
+| | In-depth article on how Alex Lynd constructed his warskating system. |
+
