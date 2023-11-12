@@ -20,3 +20,5 @@ Create Google site to host the map
 * After the data is collected and uploaded to the map, each network can be analyzed for security strength, leading to a greater understanding of Burlington's security practices. 
 
 ### [Reference Page](https://github.com/LilPest0/CCC410F22/wiki/References)
+### [Milestone](https://github.com/LilPest0/CCC410F22/milestone/1)
+### [Kanban Board](https://github.com/users/LilPest0/projects/1/views/1)
