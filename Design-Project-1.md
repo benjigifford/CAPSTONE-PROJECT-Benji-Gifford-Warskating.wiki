@@ -13,7 +13,7 @@ Gather parts needed for the build
 Determine route for warskating the Burlington area
 * The idea is to avoid residential areas and only do recon on businesses and commercial networks. Joe Eastman said that anything outside of people's home networks (residential areas) is fair game.
 
-Create Google site to host the map
+Design Map Concepts
 * Interactive map based off information collected via WiGLE
 * Users will be able to access this map online, and view public wireless access points around Burlington
 * Wireless security information as well as network speed & other info will be available
