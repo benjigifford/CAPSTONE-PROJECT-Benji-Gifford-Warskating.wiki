@@ -6,11 +6,12 @@ The proposed project seeks to create a sophisticated urban Wi-Fi network mapping
 In today’s interconnected world, access to Wi-Fi networks is essential for communication, work, and leisure. However, existing Wi-Fi network maps often lack accuracy, real-time updates, and the ability to visualize city-wide data activity. Traditional wardriving methods using vehicles are often too fast to capture all networks effectively, and they rarely provide a means for public access to this valuable information.
 
 The primary purpose of this project is to address these limitations by creating a comprehensive and interactive map that serves as a valuable resource for residents, visitors, and urban planners. My project aims to:
-	1.	Accurately Map Wi-Fi Networks: By employing specially designed network scanning technology, I can collect data with a finer degree of precision. A skateboard’s slower pace enables the system to scan for networks with greater efficiency and detail.
-	2.	Create an Interactive Map: The centerpiece of this project is the development of an interactive map allowing users to locate available Wi-Fi networks and visualize data activity in different areas of the city.
-	3.	Enhance Public Connectivity: By providing access to a detailed and up-to-date Wi-Fi network map, this project could improve public connectivity and help individuals make informed decisions about network usage, whether for work, leisure, or security-related situations.
-	4.	Support Urban Planning: The data collected will be valuable for urban planners and policymakers, aiding in decisions related to network infrastructure and digital inclusion initiatives.
-	5. 	Use wardriving to detect stalkers: Along with mapping WiFi nodes, the device that I’m building will show IoT patterns, indicating if another device is following the user.
+
+1.	Accurately Map Wi-Fi Networks: By employing specially designed network scanning technology, I can collect data with a finer degree of precision. A skateboard’s slower pace enables the system to scan for networks with greater efficiency and detail.
+2.	Create an Interactive Map: The centerpiece of this project is the development of an interactive map allowing users to locate available Wi-Fi networks and visualize data activity in different areas of the city.
+3.	Enhance Public Connectivity: By providing access to a detailed and up-to-date Wi-Fi network map, this project could improve public connectivity and help individuals make informed decisions about network usage, whether for work, leisure, or security-related situations.
+4.	Support Urban Planning: The data collected will be valuable for urban planners and policymakers, aiding in decisions related to network infrastructure and digital inclusion initiatives.
+5. 	Use wardriving to detect stalkers: Along with mapping WiFi nodes, the device that I’m building will show IoT patterns, indicating if another device is following the user.
 
 The project will involve Wi-Fi scanning technology and the development of a sophisticated data processing and visualization platform. I will deploy the device as I traverse Burlington, collecting Wi-Fi network data. This data will then be consolidated, analyzed, and integrated into an interactive map accessible via web and mobile applications.
 
