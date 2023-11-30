@@ -1,4 +1,7 @@
 # Wardriving via Skateboard (“Warskating”) : The Proposal
+
+_Benji Gifford | December 5, 2023 | CCC-410 ITS-03_
+
 ## Abstract, Problem and Purpose
 
 The proposed project seeks to create a sophisticated urban Wi-Fi network mapping system with the objective of producing an interactive map for practical use. This innovative system will utilize skateboards equipped with network scanning technology to comprehensively survey Wi-Fi networks throughout urban areas. The collected data will be consolidated and presented through an interactive map interface, enabling users to locate Wi-Fi networks and gain insights into city-wide data activity, among other features.
