@@ -12,4 +12,4 @@ The foundation for this project was laid last semester. In Sprint One, I will be
 - Fix driver issues on TFT monitor and get it up and running
 - Gain access to soldering equipment
 
-## [Kanban Board](https://github.com/users/LilPest0/projects/2/views/1)
+## More Details in my [Kanban Board](https://github.com/users/LilPest0/projects/2/views/1)
