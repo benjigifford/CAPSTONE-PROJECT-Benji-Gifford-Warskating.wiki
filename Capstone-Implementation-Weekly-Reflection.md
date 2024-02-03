@@ -15,3 +15,24 @@ Skills Acquired
 
 Ideas for Next Week
 - I can redesign the EDA schematic to better fit the new monitor, which connects through HDMI instead of GPIO pins
+
+## Week 03 Reflection
+Summary of Accomplishments
+- Fixed most of the monitor issues
+- Found chassis STL files that will fit my build
+- Upgraded monitor
+
+Issues Encountered
+- The new monitor had some issues of its own, mostly HDMI config things that I was able to figure out through some Internet research
+- The display on the screen is now shifted about 1.5" to the right, causing a bit to be cut off. I plan to spend this weekend fixing that.
+
+![image](https://github.com/LilPest0/CCC410F22/assets/90120192/98e0c7c0-ab73-4684-946b-8e21b6564044)
+
+Skills Acquired
+- Problem solving skills
+- Learned the ins-and-outs of Raspberry Pi config
+
+Ideas for Next Week
+- Reformat configs to justify the monitor
+- 3D print a chassis now that I have the STLs
+- Experiment with software
