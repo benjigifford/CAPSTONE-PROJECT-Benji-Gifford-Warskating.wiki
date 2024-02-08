@@ -36,3 +36,27 @@ Ideas for Next Week
 - Reformat configs to justify the monitor
 - 3D print a chassis now that I have the STLs
 - Experiment with software
+
+## Week 04 Reflection
+Summary of Accomplishments
+- Fixed ALL of the monitor issues
+- Printed first model of chassis
+
+![image](https://github.com/LilPest0/CCC410F22/assets/90120192/b2cc3264-7d4d-4743-8394-42e5fb6e615b)
+
+![image](https://github.com/LilPest0/CCC410F22/assets/90120192/0c7c2557-7eaa-40c1-b264-3115a2ac4a11)
+
+![image](https://github.com/LilPest0/CCC410F22/assets/90120192/72f05c39-794f-4425-a6c6-2c6faafc3c7f)
+
+Issues Encountered
+- Last week I was having trouble with the Pi's display being shifted offscreen. I figured out that in order to fix it, I had to delete a driver that was installed in one of the PiOS updates. Once that was done, I simply reformatted the overscan to make the screen fit.
+- The case I printed will probably need some revisions
+
+Skills Acquired
+- Problem solving skills
+- Learned the ins-and-outs of Raspberry Pi config
+- 3D design and printing
+
+Ideas for Next Week
+- Download and configure software (GPSD, Kismet and WiGLE)
+- 3D print a new chassis
