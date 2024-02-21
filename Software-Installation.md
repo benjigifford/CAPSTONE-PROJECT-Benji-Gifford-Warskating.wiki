@@ -8,3 +8,33 @@ This build uses three main pieces of software:
 Kismet and GPSD run on the device itself, while WiGLE is the site/utility that is used for plotting nodes on a presentable map.
 
 This article documents the process that I went through with installing and configuring these applications.
+
+### Installing net-tools
+
+- This is optional, I just thought it would be nice to do in case I wish to ssh into the device at a later point. This would make it easier to retrieve files for the WiGLE upload. (See https://www.linuxbabe.com/ubuntu/connect-to-wi-fi-from-terminal-on-ubuntu-18-04-19-04-with-wpa-supplicant)
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt install net-tools
+
+sudo apt install wpasupplicant
+wpa_passphrase <My roommate's SSID> <My roommate's WiFi Security Passcode> | sudo tee /etc/wpa_supplicant.conf
+sudo wpa_supplicant -c /etc/wpa_supplicant.conf -i wlan0
+sudo cp /lib/systemd/system/wpa_supplicant.service
+ExecStart=/sbin/wpa_supplicant -u -s -c /etc/wpa_supplicant.conf -i wlan0
+Restart=always
+```
+
+### Installing Kismet
+```
+wget -O – https://www.kismetwireless.net/repos/kismet-release.gpg.key | sudo apt-key add –
+echo ‘deb https://www.kismetwireless.net/repos/apt/git/focal focal main’ | sudo tee /etc/apt/sources.list.d/kismet.list
+sudo apt update
+sudo apt install kismet
+
+sudo systemctl enable kismet
+sudo nano /etc/kismet/kismet_site.conf
+
+```
+
+
