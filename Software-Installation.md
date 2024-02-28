@@ -4,7 +4,7 @@ https://www.busysignal.io/wigle-box-build-with-kismet-raspi-gps-wifi/
 
 This build uses three main pieces of software:
 - [Kismet](https://www.kismetwireless.net/) - Kismet is an open source sniffer, WIDS, wardriver, and packet capture tool for Wi-Fi, Bluetooth, BTLE, wireless thermometers, airplanes, power meters, Zigbee, and more. (kismetwireless.net
-- [GPSD](https://gpsd.io/) - gpsd is a computer software program that collects data from a [Global Positioning System](https://en.wikipedia.org/wiki/Global_Positioning_System) (GPS) receiver and provides the data via an [Internet Protocol](https://en.wikipedia.org/wiki/Internet_Protocol) (IP) network to potentially multiple client applications in a [server-client](https://en.wikipedia.org/wiki/Server-client_model) application architecture. Gpsd may be run as a [daemon](https://en.wikipedia.org/wiki/Daemon_(computer_software)) to operate transparently as a background task of the server. The network [interface](https://en.wikipedia.org/wiki/Interface_(computing)) provides a standardized data format for multiple concurrent client applications, such as [Kismet](https://en.wikipedia.org/wiki/Kismet_(software)) or [GPS navigation software](https://en.wikipedia.org/wiki/GPS_navigation_software). (wikipedia.org)
+- [GPSD](https://gpsd.io/) - The Global Positioning Satellite Daemon is a computer software program that collects data from a [Global Positioning System](https://en.wikipedia.org/wiki/Global_Positioning_System) (GPS) receiver and provides the data via an [Internet Protocol](https://en.wikipedia.org/wiki/Internet_Protocol) (IP) network to potentially multiple client applications in a [server-client](https://en.wikipedia.org/wiki/Server-client_model) application architecture. Gpsd may be run as a [daemon](https://en.wikipedia.org/wiki/Daemon_(computer_software)) to operate transparently as a background task of the server. The network [interface](https://en.wikipedia.org/wiki/Interface_(computing)) provides a standardized data format for multiple concurrent client applications, such as [Kismet](https://en.wikipedia.org/wiki/Kismet_(software)) or [GPS navigation software](https://en.wikipedia.org/wiki/GPS_navigation_software). (wikipedia.org)
 - [WiGLE](https://wigle.net/) - WiGLE (or Wireless Geographic Logging Engine) is a website for collecting information about the different [wireless hotspots](https://en.wikipedia.org/wiki/Hotspot_(Wi-Fi)) around the world. Users can register on the website and upload hotspot data like [GPS coordinates](https://en.wikipedia.org/wiki/GPS_coordinates), [SSID](https://en.wikipedia.org/wiki/SSID), [MAC address](https://en.wikipedia.org/wiki/MAC_address) and the encryption type used on the hotspots discovered. In addition, [cell tower](https://en.wikipedia.org/wiki/Cell_site) data is uploaded and displayed.[[1]](https://en.wikipedia.org/wiki/WiGLE#cite_note-1) (wikipedia.org)
 
 Kismet and GPSD run on the device itself, while WiGLE is the site/utility that is used for plotting nodes on a presentable map.
@@ -27,16 +27,21 @@ ExecStart=/sbin/wpa_supplicant -u -s -c /etc/wpa_supplicant.conf -i wlan0
 Restart=always
 ```
 
+At this point in the setup, plug in the WiFi antenna and the GPS device. Mine connect via USB.
+
+### Installing GPSD
+```
+
+```
+
+### Installing Aircrack (for WiFi Recon)
+```
+
+```
+
 ### Installing Kismet
 ```
-wget -O – https://www.kismetwireless.net/repos/kismet-release.gpg.key | sudo apt-key add –
-echo ‘deb https://www.kismetwireless.net/repos/apt/git/focal focal main’ | sudo tee /etc/apt/sources.list.d/kismet.list
-sudo apt update
-sudo apt install kismet
-
-sudo systemctl enable kismet
-sudo nano /etc/kismet/kismet_site.conf
 
 ```
 
-
+The software installation should now be complete. See my Kismet guide for wardriving instructions!
