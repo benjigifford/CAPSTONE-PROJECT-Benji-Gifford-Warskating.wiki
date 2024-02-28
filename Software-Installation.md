@@ -31,7 +31,10 @@ At this point in the setup, plug in the WiFi antenna and the GPS device. Mine co
 
 ### Installing GPSD
 ```
-
+sudo apt update
+sudo apt upgrade
+sudo apt install gpsd gpsd-clients python-gps
+ls /dev/ttyUSB*
 ```
 
 ### Installing Aircrack (for WiFi Recon)
