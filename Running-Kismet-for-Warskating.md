@@ -1,3 +1,9 @@
+Make a directory to store kismet wardriving logs.
+```
+sudo mkdir wardriving
+sudo cd wardriving
+```
+Now start Kismet.
 ```
 sudo kismet
 ```
