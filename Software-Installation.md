@@ -67,8 +67,17 @@ sudo airmon-ng
 Now you can see that "wlan1" has been renamed to "wlan0mon", indicating that the antenna is now in monitor mode. Next, it's time to install Kismet!
 
 ### Installing Kismet
-```
 
+Kismet is no longer a part of the Raspberry Pi repositories, which I discovered after trying to get it to install for about 30 hours. This process will show you how to defy Raspberry's rules and get Kismet working.
+```
+sudo apt update
+sudo apt upgrade
+wget -O - https://www.kismetwireless.net/repos/kismet-release.gpg.key | sudo apt-key add -
+echo 'deb https://www.kismetwireless.net/repos/apt/release/buster buster main' | sudo tee /etc/apt/sources.list.d/kismet.list
+sudo apt update
+wget http://ftp.us.debian.org/debian/pool/main/p/protobuf/libprotobuf17_3.6.1.3-2_arm64.deb
+sudo dpkg -i libprotobuf17_3.6.1.3-2_arm64.deb
+sudo apt install kismet kismet-capture-linux-wifi
 ```
 
 The software installation should now be complete. See my Kismet guide for wardriving instructions!
