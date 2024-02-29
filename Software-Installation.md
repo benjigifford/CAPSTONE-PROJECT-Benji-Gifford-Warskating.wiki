@@ -34,8 +34,20 @@ At this point in the setup, plug in the WiFi antenna and the GPS device. Mine co
 sudo apt update
 sudo apt upgrade
 sudo apt install gpsd gpsd-clients python-gps
-ls /dev/ttyUSB*
+ls /dev/ttyACM0
 ```
+
+/dev/tty/ACM0 is the default path of USB devices on the Pi. To default GPSD to this path, you can edit the /etc/default/gpsd file and specify `DEVICES="/dev/ttyACM0"`. Then, restart the gpsd service for the changes to take effect.
+
+```
+sudo nano /etc/default/gpsd
+sudo gpsd /dev/ttyACM0 -F /var/run/gpsd.sock
+sudo systemctl stop gpsd.socket
+sudo systemctl disable gpsd.socket
+sudo gpsd /dev/ttyACM0 -F /var/run/gpsd.sock
+gpsmon
+```
+gpsmon didnt like the aspect ratio I was using on my terminal. Just resize the window until those GPS logs start coming in!
 
 ### Installing Aircrack (for WiFi Recon)
 ```
