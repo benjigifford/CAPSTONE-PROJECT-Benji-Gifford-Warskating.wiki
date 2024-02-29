@@ -50,9 +50,21 @@ gpsmon
 gpsmon didnt like the aspect ratio I was using on my terminal. Just resize the window until those GPS logs start coming in!
 
 ### Installing Aircrack (for WiFi Recon)
+- We will then be selecting the WiFi antenna and putting it into monitor mode
 ```
+sudo apt update
+sudo apt upgrade
+sudo apt install aircrack-ng
+sudo airmon-ng
+```
+This will list out all of the wifi cards attached to your RPi. I had two show up, as I have my WiFi antenna plugged in, but normally you would just see the built-in RPi carf on wlan0. We will now be putting the USB WiFi antenna into monitor mode.
 
 ```
+sudo airmon-ng start wlan1
+sudo airmon-ng
+```
+
+Now you can see that "wlan1" has been renamed to "wlan0mon", indicating that the antenna is now in monitor mode. Next, it's time to install Kismet!
 
 ### Installing Kismet
 ```
