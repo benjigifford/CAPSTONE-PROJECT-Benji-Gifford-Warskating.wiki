@@ -1,6 +1,6 @@
 # Wardriving and Digital Humanities: A Proposal
 
-_Benji Gifford | December 5, 2023 | CCC-410 ITS-03_
+_Benji Gifford | December 5, 2023
 
 ## Abstract, Problem and Purpose
 
