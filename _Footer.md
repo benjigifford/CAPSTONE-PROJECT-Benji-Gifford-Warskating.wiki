@@ -11,4 +11,4 @@ Initial Design of Wardriving System
 
 ## [Project Design 2](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-2)
 
-Revised Design of Wardriving System
+Revised Design of Wardriving System, including hardware schematic
