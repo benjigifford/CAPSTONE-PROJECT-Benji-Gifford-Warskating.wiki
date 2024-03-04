@@ -5,4 +5,10 @@
 These wiki entries are the starting points for the design process of my capstone, outlining the goals, plans and ambitions of my skateboard-based wardriving system.
 
 ## [Original "Warskating" Idea](https://github.com/LilPest0/CCC410F22/wiki/Idea-%E2%84%961-%E2%80%90-Wardriving-Skateboard)
-## [Project Design 1 (Initial Design of Wardriving System)](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-1)
+## [Project Design 1](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-1)
+
+Initial Design of Wardriving System
+
+## [Project Design 2](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-2)
+
+Revised Design of Wardriving System
