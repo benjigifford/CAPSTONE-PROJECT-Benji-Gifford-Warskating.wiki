@@ -1,6 +1,6 @@
 # How to Warskate
 
-A guide for everything warskating, covering everything from building the ring to conducting the wardriving. Does not include a tutorial for riding a skateboard.
+A guide for warskating, covering everything from building the ring to conducting the wardriving. Does not include a tutorial for riding a skateboard.
 
 ## [Software Installation](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Wardriving-on-a-Raspberry-Pi:-Software-Installation-(Kismet,-GPSD-and-Aircrack))
 
