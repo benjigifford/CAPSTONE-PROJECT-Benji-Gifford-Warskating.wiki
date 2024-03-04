@@ -1,4 +1,8 @@
 # Warskating Basics
 
+![image](https://github.com/LilPest0/CCC410F22/assets/90120192/be24cb60-a00f-4870-b918-f4fd8f5a99b8)
+
+These wiki entries are the starting points for the design process of my capstone, outlining the goals, plans and ambitions of my skateboard-based wardriving system.
+
 ## [Original "Warskating" Idea](https://github.com/LilPest0/CCC410F22/wiki/Idea-%E2%84%961-%E2%80%90-Wardriving-Skateboard)
 ## [Project Design 1 (Initial Design of Wardriving System)](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-1)
