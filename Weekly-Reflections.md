@@ -60,3 +60,27 @@ Skills Acquired
 Ideas for Next Week
 - Download and configure software (GPSD, Kismet and WiGLE)
 - 3D print a new chassis
+
+## Week 8 reflection:
+
+Summary of Accomplishments
+
+- Over the last 5 weeks, I finished the hardware and software sides of the build. 
+- I fixed the issues with the monitor
+- I installed all necessary programs, drivers and daemons for wardriving
+- 3D-printed a case for the device
+- Acquired a new portable and rechargeable battery pack so I don’t take 1200 amps to the finger again
+
+Issues Encountered
+
+- It turns out Kismet was removed from the apt libraries, so I had to install it from the third party site. This process proved to be extraordinary challenging and took nearly two weeks of researching and running in circles to complete.
+
+Skills Acquired
+- Problem solving skills
+- Kismet
+- Installation methods through Linux CLI
+
+Ideas for Next Week
+
+- Try doing a sample run of Kismet to finalize the process of wardriving
+- Perhaps automate this process with a bash script
