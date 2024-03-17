@@ -84,3 +84,21 @@ Ideas for Next Week
 
 - Try doing a sample run of Kismet to finalize the process of wardriving
 - Perhaps automate this process with a bash script
+
+## Week 9 reflection:
+
+Summary of Accomplishments
+
+- I spent this week of spring break in Iceland on vacation, so I did not get around to working on the physical project as I couldn't bring it with me. (I don't think TSA is into wardriving skateboard modules.)
+- Once I returned to Burlington, I spent some time thinking about how I can conduct test runs to prove the project's concept.
+
+Issues Encountered
+
+- Travel made it hard to make much progress this week.
+
+Skills Acquired
+- Developing planning skills
+
+Ideas for Next Week
+
+- Try doing a sample run of Kismet to finalize the process of wardriving
