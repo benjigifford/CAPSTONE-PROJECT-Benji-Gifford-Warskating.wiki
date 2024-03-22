@@ -12,7 +12,7 @@ Going over the parts you need and how to get the Pi up and running.
 
 Guide on how to install wardriving software needed on the Raspberry Pi
 
-## [Running Kismet](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Running-Kismet-for-Warskating)
+## [Running Kismet and Uploading Logs](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Running-Kismet-for-Warskating)
 
 A tutorial for conducting a wardriving/datagen session after the hardware & software has been set up
 
