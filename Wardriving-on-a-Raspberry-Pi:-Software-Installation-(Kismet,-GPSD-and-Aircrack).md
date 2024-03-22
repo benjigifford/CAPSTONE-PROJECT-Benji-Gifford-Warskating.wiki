@@ -80,4 +80,21 @@ sudo dpkg -i libprotobuf17_3.6.1.3-2_arm64.deb
 sudo apt install kismet kismet-capture-linux-wifi
 ```
 
-The software installation should now be complete. See my Kismet guide for wardriving instructions!
+### Running Kismet
+
+The last step in the process is to take a shot at running Kismet. This was a bit difficult for me to do, but I discovered that your user must be in the kismet group to run Kismet.
+```
+sudo usermod -a -G kismet yourusername
+```
+
+Kismet requires a couple setup steps before you run it. I simplified this by writing a simple bash script `kismet.sh`:
+```
+sudo gpsd /dev/ttyAMC0 -F /var/run/gpsd.sock # sets GPS to run from the USB module
+sudo airmon-ng # sets aircrack to monitor so it can start scanning
+sudo airmon-ng start wlan1 # starts scanning on the WiFi antenna interface
+sudo kismet # starts kismet with root privileges
+```
+
+After these steps, run the bash script and navigate to `localhost:2501` in the Raspberry Pi's web browser. This is the Kismet web interface.
+
+Go to the hamburger menu in the top left, and select `Data Sources`. Then activate wlan1 for 802.11 scanning, or the Bluetooth source to scan for more devices. I like to run both of them for maximum output.
