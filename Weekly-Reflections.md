@@ -102,3 +102,26 @@ Skills Acquired
 Ideas for Next Week
 
 - Try doing a sample run of Kismet to finalize the process of wardriving
+
+## Week 10 reflection:
+
+Summary of Accomplishments
+
+- This week, I had a meeting with Joe. He told me to move the scope of my project to not only detect WiFi nodes, but also Bluetooth. I'm happy to say I was able to successfully prove my ability to do both.
+- I finally got Kismet to run and detect devices, such as WiFi routers, any IoT device, Bluetooth devices and even cars driving by my house. I was able to see BSSIDs and MAC addresses for all of them, and then save the logs once I was done.
+- I also got the GPS system to work, so I can see my elevation, latitude and longitude and positions of devices.
+
+Issues Encountered
+
+- Trouble in getting the GPS to work, I fixed it by changing permissions and updating a config file.
+- I was struggling to actually run Kismet itself, but I was able to fix it by changing a few configs and permissions.
+
+Skills Acquired
+- Bash scripting
+- Problem solving
+
+Ideas for Next Week
+
+- Start warskating in parking lots to gather Bluetooth and 802.11 information from cars
+- Try picking up signals from airplanes by the airport
+- Start building the map
