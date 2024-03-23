@@ -45,6 +45,7 @@ sudo gpsd /dev/ttyACM0 -F /var/run/gpsd.sock
 sudo systemctl stop gpsd.socket
 sudo systemctl disable gpsd.socket
 sudo gpsd /dev/ttyACM0 -F /var/run/gpsd.sock
+sudo usermod -a -G dialout $USER
 gpsmon
 ```
 gpsmon didnt like the aspect ratio I was using on my terminal. Just resize the window until those GPS logs start coming in!
