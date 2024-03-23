@@ -14,4 +14,22 @@
 | | Precedent of warskating |
 | [7](references#7) | Cook, Jeremy (2019). AuditPi Portable Pi Setup and “WarSkating” Device. hackster.io. https://www.hackster.io/news/auditpi-portable-pi-setup-and-warskating-device-a152c2a0962f |
 | | In-depth article on how Alex Lynd constructed his warskating system. |
+| [8](references#8) | Dustin (2023). A Wigle Box Build with Kismet, RasPi, GPS and WiFi – Oh My.
+ busyssignal.io. https://www.busysignal.io/wigle-box-build-with-kismet-raspi-gps-wifi/ |
+| | A complete guide for building a Pi-Based wardriving system. |
+| [9](references#9) | Dustin (2023). A Wigle Box Build with Kismet, RasPi, GPS and WiFi – Oh My.
+ busyssignal.io. https://www.busysignal.io/wigle-box-build-with-kismet-raspi-gps-wifi/ |
+| | A complete guide for building a Pi-Based wardriving system. |
+| [10](references#10) | Bombal, David & Kinzie, Kody (2022). Raspberry Pi War Driving with Kody
+ [David Bombal Clips](https://www.youtube.com/@davidbombalofficialclips). https://www.youtube.com/watch?v=EmvKgLO0pPY |
+| | A demonstration of Kismet on a Raspberry Pi system. |
+| [11](references#11) | Bernardy, Cody (2020). How to go Wardriving With a Raspberry Pi!
+[Cody Bernardy](https://www.youtube.com/@0x4rk0). https://www.youtube.com/watch?v=Vg-xSwQY5rI |
+| | A tutorial for RPi wardriving, a bit outdated but still helpful. |
+| [12](references#12) | Emmet (2022). How to Setup a Raspberry Pi Network Scanner.
+pimylifeup.com. https://pimylifeup.com/raspberry-pi-network-scanner/ |
+| | This focuses more on the networking part of Kismet rather than the GPS |
+| [13](references#13) | Dalton, Gary (2016). Kismet on Raspberry Pi.
+intellamech.com. http://www.intellamech.com/RaspberryPi-projects/rpi3_kismet.html |
+| | A tutorial for RPi wardriving, a bit outdated but still helpful. |
 
