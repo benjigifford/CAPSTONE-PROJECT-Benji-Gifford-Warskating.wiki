@@ -50,6 +50,16 @@ gpsmon
 ```
 gpsmon didnt like the aspect ratio I was using on my terminal. Just resize the window until those GPS logs start coming in!
 
+Open the Kismet configuration file:
+```
+sudo nano /etc/kismet/kismet.conf
+```
+Modify the GPS configuration lines as follows:
+```
+gps=true
+gps_device=/dev/ttyACM0
+```
+
 ### Installing Aircrack (for WiFi Recon)
 - We will then be selecting the WiFi antenna and putting it into monitor mode
 ```
