@@ -13,6 +13,8 @@ In the first half of the semester, I succeeded in building a modular portable co
 ## Objectives Accomplished:
 
 ### Successfully Installing Kismet
+For starters, Kismet is no longer a part of the Raspberry Pi repositories, which I discovered after trying to get it to install for about 30 hours. The project up until this point has had a ton of roadblocks, a significant portion of those being with this software.
+
 
 ### Successfully Running Kismet
 
