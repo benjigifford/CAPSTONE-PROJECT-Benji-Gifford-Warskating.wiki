@@ -16,6 +16,10 @@ In the first half of the semester, I succeeded in building a modular portable co
 
 ### Successfully Running Kismet
 
+802.11
+
+Bluetooth
+
 ### Getting the GPS to Work
 
 ### Sample Runs
