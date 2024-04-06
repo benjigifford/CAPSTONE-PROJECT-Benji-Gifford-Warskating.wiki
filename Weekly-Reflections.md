@@ -103,7 +103,7 @@ Ideas for Next Week
 
 - Try doing a sample run of Kismet to finalize the process of wardriving
 
-## Week 10 reflection:
+## Week 10 Reflection:
 
 Summary of Accomplishments
 
@@ -125,3 +125,27 @@ Ideas for Next Week
 - Start warskating in parking lots to gather Bluetooth and 802.11 information from cars
 - Try picking up signals from airplanes by the airport
 - Start building the map
+
+## Week 11 reflection:
+
+Summary of Accomplishments
+
+- Conducted some wardriving around the University Mall and the BTV airport
+- Scanned for 802.11 & Bluetooth devices
+- Analyzed data
+
+Issues Encountered
+
+- Trouble in getting the GPS to work
+- Trouble in converting data from kismet logs
+
+Skills Acquired
+- Data analysis & processing
+- Problem solving
+
+Ideas for Next Week
+
+- Do some more warskating
+- Analyze data and draw conclusions from it
+- Start forming a report
+- Data node mapping
