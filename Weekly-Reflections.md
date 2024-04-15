@@ -171,3 +171,5 @@ Ideas for Next Week
 - Finish presentation
 - Form report
 - Make a demo video
+
+![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/7c876964-27ce-422e-a571-65ea2fe402a3)
