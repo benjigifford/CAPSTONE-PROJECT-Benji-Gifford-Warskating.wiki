@@ -149,3 +149,25 @@ Ideas for Next Week
 - Analyze data and draw conclusions from it
 - Start forming a report
 - Data node mapping
+
+## Week 12 reflection:
+
+Summary of Accomplishments
+
+- More wardriving, this time with a car
+- Prepared a presentation for the Capstone Showcase
+- Reconfigured hardware to be more ergonomic
+
+Issues Encountered
+
+- Trouble in getting the USB enumeration to work when I rearranged the hardware. I was able to solve this pretty easily with some handiwork.
+
+Skills Acquired
+- Hardware skills
+- Problem solving
+
+Ideas for Next Week
+
+- Finish presentation
+- Form report
+- Make a demo video
