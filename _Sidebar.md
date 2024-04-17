@@ -4,7 +4,7 @@
 
 A guide for warskating, covering everything from building the rig to compiling the logs. Does not include a tutorial for riding a skateboard.
 
-## [Hardware Build (WORK IN PROGRESS)]()
+## [Hardware Build](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Hardware-Build)
 
 Going over the parts you need and how to get the Pi up and running.
 
