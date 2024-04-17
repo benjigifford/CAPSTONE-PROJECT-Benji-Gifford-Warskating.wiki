@@ -4,6 +4,8 @@
 
 These wiki entries are the starting points for the design process of my capstone, outlining the goals, plans and ambitions of my skateboard-based wardriving system.
 
+
+
 ## [Original "Warskating" Idea](https://github.com/LilPest0/CCC410F22/wiki/Idea-%E2%84%961-%E2%80%90-Wardriving-Skateboard)
 
 ## [Topic Decomposition](https://github.com/LilPest0/CCC410F22/wiki/Topic-Decomposition:-Warskating)
