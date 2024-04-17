@@ -20,4 +20,6 @@ Sprint Reports:
 - [Sprint IV]()
 
 ***
-[References:](https://github.com/LilPest0/CCC410F22/wiki/References) Works cited for this project
+
+### References
+- [Works cited for this project](https://github.com/LilPest0/CCC410F22/wiki/References) 
