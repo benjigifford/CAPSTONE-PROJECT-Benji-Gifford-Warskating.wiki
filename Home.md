@@ -8,7 +8,7 @@ The main focus of this project is the construction of a mobile reconnaissance sy
 
 Combining this with other parts I sourced, I spent the semester creating THRESHER, a mobile pentesting and security auditing platform.
 
-![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/3715886a-4886-475d-9c0a-e655f0b583c8)
+![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/cd208908-0ae3-4df9-b43e-2406656f895f)
 
 Small enough to fit into a hand or bag, this fun-sized modular computer equipped with a GPS can scan a vast range of networks and areas, with compatibility to allow for further customization and improvement.
 
