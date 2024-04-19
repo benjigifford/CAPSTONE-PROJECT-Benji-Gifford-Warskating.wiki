@@ -4,14 +4,6 @@
 
 A guide for warskating, covering everything from building the rig to compiling the logs. Does not include a tutorial for riding a skateboard.
 
-## [Hardware Build](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Hardware-Build)
-
-Going over the parts you need and how to get the Pi up and running.
-
-## [Software Installation](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Wardriving-on-a-Raspberry-Pi:-Software-Installation-(Kismet,-GPSD-and-Aircrack))
-
-Guide on how to install wardriving software needed on the Raspberry Pi
-
 ### Info
 [Original "Warskating" Idea](https://github.com/LilPest0/CCC410F22/wiki/Idea-%E2%84%961-%E2%80%90-Wardriving-Skateboard)
 
