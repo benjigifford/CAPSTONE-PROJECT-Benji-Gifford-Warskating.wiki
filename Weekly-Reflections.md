@@ -196,3 +196,6 @@ Objectives for Next Week
 
 - Finish presentation
 - Make final video 
+
+![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/b0a97f27-14a4-474f-947a-f9a7ace3e523)
+
