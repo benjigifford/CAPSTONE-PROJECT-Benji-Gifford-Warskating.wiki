@@ -1,25 +1,10 @@
-### Info
-[Original "Warskating" Idea](https://github.com/LilPest0/CCC410F22/wiki/Idea-%E2%84%961-%E2%80%90-Wardriving-Skateboard)
+# THRESHER Build Guide
 
-[Topic Decomposition](https://github.com/LilPest0/CCC410F22/wiki/Topic-Decomposition:-Warskating)
+## [Hardware Build](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Hardware-Build)
 
-[Project Design 1](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-1)
-Initial Design of Wardriving System
+Going over the parts you need and how to get the Pi up and running.
 
-[Project Design 2:](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-2) Revised Design of Wardriving System, including hardware schematic
-***
-### Timeline
+## [Software Installation](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Wardriving-on-a-Raspberry-Pi:-Software-Installation-(Kismet,-GPSD-and-Aircrack))
 
-- [Weekly Changelog](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Weekly-Reflections)
+Guide on how to install wardriving software needed on the Raspberry Pi
 
-Sprint Reports:
-
-- [Sprint I](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-One)
-- [Sprint II](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/3.1-Sprint-Deliverable,-Objectives,-and-Tasks)
-- [Sprint III](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-Three-Report)
-- [Sprint IV]()
-
-***
-
-### References
-- [Works cited for this project](https://github.com/LilPest0/CCC410F22/wiki/References) 
