@@ -174,7 +174,7 @@ Ideas for Next Week
 
 ![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/7c876964-27ce-422e-a571-65ea2fe402a3)
 
-## Week 12 reflection:
+## Week 13 reflection:
 
 Less than two weeks remain until the due date of the Capstone project. The construction of the THRESHER wardriving system is complete, along with the datagen. All that's left to do now is to prepare the final demonstration.
 
