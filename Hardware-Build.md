@@ -147,3 +147,18 @@ Save and close the file. Insert the SD card in the Pi.
 
 ## Hardware Assembly
 
+The monitor comes with a connector for the Pi, and it uses AUX, USB-C & MicroHDMI. Simply plug it in, screw the two together and you have your basic computer!
+
+![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/f887b78e-9f11-4f2d-bdec-7c5807f122f1)
+
+![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/a9a38d98-71be-41e5-8275-e741e24f6232)
+
+The case is 3D printed, and the STL can be sourced [here.](https://github.com/eleclab-rpi/7INCH4_HDMI_1280x400/blob/main/7inch4_1280x400_Case_Type3B_For_RPI.STL)
+
+The rest of the components all connect via USB, so its basically just plug & play.
+
+I taped the battery to the back to make the device a bit more ergonomic.
+
+![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/44965656-0ff1-498d-b68a-06af7be9e0f1)
+
+And that's it! See how to get the software up and running in the next [guide.](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Wardriving-on-a-Raspberry-Pi:-Software-Installation-(Kismet,-GPSD-and-Aircrack))
