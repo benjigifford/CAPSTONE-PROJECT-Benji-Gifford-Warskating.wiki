@@ -18,5 +18,4 @@
 | [14](references#14) | United States Department of Justice (1986). 9-48.000 - Computer Fraud and Abuse Act. USDoJ. [Link](https://www.justice.gov/jm/jm-9-48000-computer-fraud) Federal regulations cited for personal data protection. |
 | [15](references#15) | Recording Law (2024). Vermont Recording Laws. Recording Law. [Link](https://recordinglaw.com/united-states-recording-laws/one-party-consent-states/vermont-recording-laws/) Vermont Wiretapping Laws. |
 | [16](references#16) | City of Burlington (2024). BURLINGTON CODE OF ORDINANCES. burlingtonvt.gov. [Link](https://www.codepublishing.com/VT/Burlington/) Burlington City Ordinances. |
-| [17](references#17) | Kaspersky (2024). What is wardriving? Definition and explanation
-. usa.kaspersky.com. [Link](https://usa.kaspersky.com/resource-center/definitions/what-is-wardriving) AO Kaspersky Lab. |
+| [17](references#17) | Kaspersky (2024). What is wardriving? Definition and explanation. usa.kaspersky.com. [Link](https://usa.kaspersky.com/resource-center/definitions/what-is-wardriving) AO Kaspersky Lab. |
