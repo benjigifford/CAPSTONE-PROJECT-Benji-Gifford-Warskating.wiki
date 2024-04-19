@@ -21,17 +21,25 @@ Guide on how to install wardriving software needed on the Raspberry Pi
 Initial Design of Wardriving System
 
 [Project Design 2:](https://github.com/LilPest0/CCC410F22/wiki/Design-Project-2) Revised Design of Wardriving System, including hardware schematic
+
+[Wardriving and Digital Humanities: A Proposal](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Wardriving-and-Digital-Humanities:-A-Proposal)
 ***
 ### Timeline
 
 - [Weekly Changelog](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Weekly-Reflections)
 
-Sprint Reports:
+Sprint Statements:
 
 - [Sprint I](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-One)
 - [Sprint II](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/3.1-Sprint-Deliverable,-Objectives,-and-Tasks)
 - [Sprint III](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-Three-Report)
 - [Sprint IV]()
+
+Sprint Reports:
+- [Sprint I](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-One)
+- [Sprint II](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/3.1-Sprint-Deliverable,-Objectives,-and-Tasks)
+- [Sprint III](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/3.1-Sprint-Deliverable,-Objectives,-and-Tasks)
+- [Sprint IV](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-4-Update-Meeting)
 
 ***
 
