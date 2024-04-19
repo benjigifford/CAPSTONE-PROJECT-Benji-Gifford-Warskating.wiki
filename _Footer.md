@@ -8,3 +8,4 @@ Going over the parts you need and how to get the Pi up and running.
 
 Guide on how to install wardriving software needed on the Raspberry Pi
 
+![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/6a09e84f-6af9-4353-b8be-051f77c78e9b)
