@@ -176,6 +176,8 @@ Ideas for Next Week
 
 ## Week 12 reflection:
 
+Less than two weeks remain until the due date of the Capstone project. The construction of the THRESHER wardriving system is complete, along with the datagen. All that's left to do now is to prepare the final demonstration.
+
 Summary of Accomplishments
 
 - Created slideshow for presentation
