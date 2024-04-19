@@ -173,3 +173,24 @@ Ideas for Next Week
 - Make a demo video
 
 ![image](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/assets/90120192/7c876964-27ce-422e-a571-65ea2fe402a3)
+
+## Week 12 reflection:
+
+Summary of Accomplishments
+
+- Created slideshow for presentation
+- Began planning final video
+- Sprint IV meeting with Eastman
+
+Issues Encountered
+
+- None
+
+Skills Acquired
+- Making kickass presentations
+- Articulating my knowledge of wireless recon
+
+Objectives for Next Week
+
+- Finish presentation
+- Make final video 
