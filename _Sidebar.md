@@ -25,7 +25,7 @@ Sprint Statements:
 - [Sprint I](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-One)
 - [Sprint II](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/3.1-Sprint-Deliverable,-Objectives,-and-Tasks)
 - [Sprint III](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-Three-Report)
-- [Sprint IV]()
+- [Sprint IV](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/4.1-Sprint-Deliverable,-Objectives,-and-Tasks)
 
 Sprint Reports:
 - [Sprint I](https://github.com/LilPest0/CAPSTONE-PROJECT-Benji-Gifford-Warskating/wiki/Sprint-One)
