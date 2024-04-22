@@ -1,5 +1,3 @@
-
-
 |        | Citations |
 |--------|---------------------------------------------------------------------------------------------|
 | [1](references#1)  | Sapiezynski , P., Gatej, R., Mislove, A., & Lehmann, S. (2015, October 28). Opportunities and Challenges in Crowdsourced Wardriving. Retrieved September 14, 2023. [Link](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/2815675.2815711) This article serves as a good jumping-off point for getting into wardriving. |
@@ -19,3 +17,13 @@
 | [15](references#15) | Recording Law (2024). Vermont Recording Laws. Recording Law. [Link](https://recordinglaw.com/united-states-recording-laws/one-party-consent-states/vermont-recording-laws/) Vermont Wiretapping Laws. |
 | [16](references#16) | City of Burlington (2024). BURLINGTON CODE OF ORDINANCES. burlingtonvt.gov. [Link](https://www.codepublishing.com/VT/Burlington/) Burlington City Ordinances. |
 | [17](references#17) | Kaspersky (2024). What is wardriving? Definition and explanation. usa.kaspersky.com. [Link](https://usa.kaspersky.com/resource-center/definitions/what-is-wardriving) AO Kaspersky Lab. |
+| [18](references#18) | I. Constandache, R. R. Choudhury and I. Rhee, "Towards Mobile Phone Localization without War-Driving," 2010 Proceedings IEEE INFOCOM, San Diego, CA, USA, 2010, pp. 1-9, doi: 10.1109/INFCOM.2010.5462058. Mobile phone localization techniques without the need for wardriving. |
+| [19](references#19) | Y. Zou, J. Zhu, X. Wang and L. Hanzo, "A Survey on Wireless Security: Technical Challenges, Recent Advances, and Future Trends," in Proceedings of the IEEE, vol. 104, no. 9, pp. 1727-1765, Sept. 2016, doi: 10.1109/JPROC.2016.2558521. A comprehensive survey on wireless security covering technical challenges, recent advances, and future trends. |
+| [20](references#20) | S. K. Miller, "Facing the challenge of wireless security," in Computer, vol. 34, no. 7, pp. 16-18, July 2001, doi: 10.1109/2.933495. Discusses the challenges and solutions in wireless security. |
+| [21](references#21) | Bhagyavati, Wayne C. Summers, Anthony DeJoie. "Wireless security techniques: an overview," ACM Digital Library. [Link](https://dl.acm.org/doi/abs/10.1145/1059524.1059541) An overview of wireless security techniques. |
+| [22](references#22) | Rodrigo Roman, Javier Lopez. "Integrating wireless sensor networks and the internet: a security analysis," Internet Research, ISSN: 1066-2243, 3 April 2009. [Link](https://www.emerald.com/insight/content/doi/10.1108/10662240910952373/full/html) Security analysis of integrating wireless sensor networks with the internet. |
+| [23](references#23) | Kalpana Sharma, M K Ghose. "Wireless Sensor Networks: An Overview on its Security Threats," CSE Department, SMIT, Sikkim, India. [Link](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=4a3299e38c5c5d131d9b8dd8f0ac352140a11580) Overview of security threats in wireless sensor networks. |
+| [24](references#24) | Stanley Wong, "The evolution of wireless security in 802.11 networks: WEP, WPA and 802.11 standards," GSEC Practical v1.4b, May 20, 2003. [Link](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=383ac2849fe53714c1b64e1d23392c0789730bc4) Describes the evolution of wireless security in 802.11 networks. |
+| [25](references#25) | Minkyong Kim, Jeffrey J. Fielding & David Kotz. "Risks of Using AP Locations Discovered Through War Driving," Lecture Notes in Computer Science, volume 3968. [Link](https://link.springer.com/chapter/10.1007/11748625_5) Analyzes the errors in estimated AP locations and their impact on location-based applications. |
+| [26](references#26) | Va. J.L. & Tech. 1 (2004). "War, Peace, or Stalemate: Wargames, Wardialing, Wardriving, and the Emerging Market for Hacker Ethics." [Link](https://heinonline.org/HOL/LandingPage?handle=hein.journals/vjolt9&div=11&id=&page=) Discusses the ethical considerations of wardriving and related activities. |
+
